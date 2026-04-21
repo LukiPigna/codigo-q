@@ -1,7 +1,7 @@
 {
-  "name": "QR Generator",
-  "short_name": "QR Gen",
-  "description": "Generador de códigos QR con colores personalizados",
+  "name": "LP Tools",
+  "short_name": "LP Tools",
+  "description": "QR Generator y conversor RAW a JPG",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0d0d0d",

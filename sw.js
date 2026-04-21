@@ -1,4 +1,4 @@
-const CACHE = 'qr-gen-v1';
+const CACHE = 'lp-tools-v2';
 const ASSETS = [
   '/',
   '/index.html',
